@@ -136,9 +136,9 @@ const handleRegister = async () => {
   try {
     // Intentar registrar al usuario
     await authService.register({
-      name: name.value,
+      nombre: name.value,
       email: email.value,
-      password: password.value
+      contrasenia: password.value
     })
 
     // Registro exitoso

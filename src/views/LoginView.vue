@@ -100,7 +100,7 @@ const handleLogin = async () => {
     // Intentar hacer login con las credenciales
     await authService.login({
       email: email.value,
-      password: password.value
+      contrasenia: password.value
     })
 
     // Si llegamos aquí, el login fue exitoso
