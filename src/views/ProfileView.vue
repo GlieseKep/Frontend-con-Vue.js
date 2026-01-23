@@ -25,14 +25,14 @@
 
         <!-- Avatar simple con inicial -->
         <div class="avatar">
-          {{ getInitial(user.name) }}
+          {{ getInitial(user.nombre) }}
         </div>
 
         <!-- Información del usuario -->
         <div class="user-info">
           <div class="info-item">
             <span class="label">Nombre:</span>
-            <span class="value">{{ user.name }}</span>
+            <span class="value">{{ user.nombre }}</span>
           </div>
 
           <div class="info-item">
@@ -42,7 +42,7 @@
 
           <div class="info-item">
             <span class="label">ID de Usuario:</span>
-            <span class="value">{{ user.sub || user.id }}</span>
+            <span class="value">{{ user.userId }}</span>
           </div>
         </div>
 
