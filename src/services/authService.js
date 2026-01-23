@@ -16,6 +16,7 @@ import api from './api'
  * Contiene todos los métodos para manejar la autenticación de usuarios
  */
 const authService = {
+
     /**
      * Registrar un nuevo usuario
      * @param {Object} userData - Datos del usuario {email, password, name}
@@ -63,6 +64,7 @@ const authService = {
             throw error.response?.data || { message: 'Error al obtener perfil' }
         }
     },
+
     /**
      * Cerrar sesión
      * Elimina el token del almacenamiento local

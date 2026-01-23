@@ -71,8 +71,8 @@
  * Lógica del componente LoginView
  * Usamos Composition API con <script setup>
  */
-import {ref} from 'vue'
-import {useRouter} from 'vue-router'
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
 import authService from '../services/authService'
 
 // Obtener el router para navegación programática
